@@ -25,3 +25,7 @@ Module for any CMS
 ### Websites that trust CleanTalk!
 
 ![CleanTalk Anti-Spam Rating](https://cleantalk.org/webpack/img/cleantalk_rating.png)
+
+**Related**
+
+- [php-anticrawler](https://github.com/CleanTalk/php-anticrawler) - PHP library that blocks AI crawlers (GPTBot, ClaudeBot), scrapers and bad bots by User-Agent and IP lists, no captcha. Works alongside this package on any PHP site.
